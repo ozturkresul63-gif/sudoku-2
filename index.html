@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudoku Game | OZTR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-1">
+
+<h1>Sudoku Game</h1>
+
+<div class="top-bar">
+    <div>Seviye: <span id="level-display">1</span></div>
+    <div>Puan: <span id="total-score">0</span></div>
+    <div>⏱ Süre: <span id="timer">00:00</span></div>
+    <div>Tamamlanan Süre: <span id="completed-time">--:--</span></div>
+</div>
+
+<div class="sudoku-container">
+    <table>
+        <tbody id="sudoku-grid"></tbody>
+    </table>
+</div>
+
+<div class="buttons">
+    <button id="new-btn">Yeni Sudoku</button>
+    <button id="solve-btn">Çöz</button>
+    <button id="reset-btn">Temizle</button>
+</div>
+
+<div class="scoreboard">
+    <h3>Skorlar (Süreye Göre)</h3>
+    <ol id="score-list"></ol>
+</div>
+
+<audio id="win-sound" src="ping.mp3" preload="auto"></audio>
+
+<script src="index.js"></script>
+</body>
+</html>
